@@ -30,7 +30,7 @@ layout: null
 </header>
 <main class="wrap">
 <h1>Suporte</h1>
-<p class="meta">Última atualização: <time datetime="2026-11-20">20 de novembro de 2026</time>. Descreve a versão v2 (versão 2.0.0 do app): conta opcional, catálogo, classificações e fotos de capa.</p>
+<p class="meta">Última atualização: <time datetime="2026-11-28">28 de novembro de 2026</time>. Descreve a versão v2 (versão 2.0.0 do app): conta opcional, perfil simples, catálogo, classificações, fotos de capa e fotos de perfil.</p>
 <h2 id="contact">1. Contato</h2>
 <div class="card">
   <p>Escreva para o contato de suporte: <a class="contact" href="mailto:{{ site.support_email }}">{{ site.support_email }}</a></p>
@@ -49,19 +49,25 @@ layout: null
 <h3>Como passo para um iPhone novo sem conta?</h3>
 <p>Seus dados vão junto no backup do seu iPhone. Faça o backup do iPhone antigo no iCloud ou em um computador e restaure esse backup no iPhone novo.</p>
 <h3>Como exporto ou apago meus dados?</h3>
-<p>Em Ajustes, Seus dados: exporte todos os seus dados em JSON (as fotos de caixas não são incluídas) ou suas montagens em CSV, ou use Apagar todos os meus dados para remover deste iPhone seus quebra-cabeças, montagens, pausas, fotos e ajustes (exceto o idioma do app). Com a sessão iniciada, você escolhe entre "Apagar só deste iPhone", que mantém sua conta e seus dados nos nossos servidores, e "Apagar tudo, inclusive na nuvem", que também exclui sua conta (veja a seção 3).</p>
+<p>Em Ajustes, Seus dados: exporte todos os seus dados em JSON (as fotos de caixas não são incluídas) ou suas montagens em CSV, ou use Apagar todos os meus dados, onde você escolhe o que apagar: seus quebra-cabeças (com a foto da caixa e as montagens), só as suas montagens e, com a sessão iniciada, seus amigos. Apagar quebra-cabeças também restaura seus ajustes (exceto o idioma do app). Com a sessão iniciada, "Apagar também da nuvem" apaga além disso o que você escolher na sua conta; sem ela, os dados são removidos só deste iPhone e o iPhone sai da conta. Sua conta e seu perfil ficam nos dois casos; para excluí-los, veja a seção 3.</p>
 <h3>As imagens de resultado que compartilho saem do meu iPhone?</h3>
-<p>Só pela folha de compartilhamento, para o destino que você escolher. O app cria a imagem no seu iPhone, não a guarda e nós nunca a recebemos.</p>
+<p>Só pela folha de compartilhamento, para o destino que você escolher. O app cria a imagem no seu iPhone, a imagem não leva metadados, o app não a guarda e nós nunca a recebemos.</p>
 <h3>O código de barras não foi encontrado.</h3>
 <p>Cadastre o quebra-cabeça manualmente e deixe "Enviar ao catálogo" ativado, para que o código de barras entre no catálogo.</p>
 <h3>Preciso entrar com uma conta?</h3>
-<p>Não. Entrar é opcional; sem conta o app funciona por completo e seus dados ficam no seu iPhone. Uma conta acrescenta sincronização, classificações e amigos.</p>
+<p>Não. Entrar é opcional; sem conta o app funciona por completo e seus dados ficam no seu iPhone. Uma conta acrescenta sincronização, classificações e amigos. Você pode entrar com o Google ou, onde o app oferecer, com a Apple, ou participar das classificações com um perfil simples que não exige login.</p>
 <h3>Como funcionam as classificações e os tempos informados pelo usuário?</h3>
 <p>As classificações são por quebra-cabeça e por modalidade. Cada tempo é informado por quem montou o quebra-cabeça; o Krono Puzzle não tem como verificá-lo.</p>
 <h3>Como desativo as classificações públicas?</h3>
 <p>Em Ajustes, Conta, Perfil, desative "Mostrar meus tempos nas classificações públicas". Seus tempos saem então das classificações Global e do País na hora; seus amigos continuam vendo-os na classificação de Amigos.</p>
-<h3>Como denuncio um tempo?</h3>
-<p>Abra o tempo nas classificações e escolha denunciá-lo, com um motivo e uma observação opcional. As denúncias são vistas só pelo moderador.</p>
+<h3>Como denuncio um tempo, um nome ou uma foto?</h3>
+<p>Abra o tempo, o nome ou a foto de perfil nas classificações ou na sua lista de amigos e escolha denunciá-lo, com um motivo e uma observação opcional. As denúncias são vistas só pelo moderador.</p>
+<h3>Como bloqueio alguém e como desfaço?</h3>
+<p>Escolha Bloquear em uma linha das classificações ou na sua lista de amigos. A pessoa sai das suas classificações e a amizade termina; ela não é avisada. Para desfazer, abra Ajustes, Conta, Pessoas bloqueadas e escolha Desbloquear.</p>
+<h3>Como adiciono, troco ou removo minha foto de perfil?</h3>
+<p>Em Ajustes, Conta, Perfil, use a linha da foto para adicionar ou trocar sua foto (da sua biblioteca de fotos, da câmera ou de Arquivos) ou para removê-la. Uma foto removida deixa de ser mostrada na hora e o arquivo é apagado em poucas horas. Excluir sua conta também a apaga.</p>
+<h3>O que é um perfil simples e o que acontece se eu perder meu iPhone?</h3>
+<p>Um perfil simples permite participar das classificações sem entrar com a Apple nem com o Google. O segredo dele fica no chaveiro do seu iPhone, então ele vive só nesse iPhone: passa para um iPhone novo apenas se você restaurar um backup criptografado, e se você apagar o app ou perder o iPhone sem backup, ninguém poderá entrar nele de novo. Para mantê-lo, vincule-o a uma conta do Google em Ajustes, Conta, Perfil. Um perfil simples sem uso por 90 dias sai das classificações públicas até você voltar a usá-lo, e um sem uso por 365 dias é excluído.</p>
 <h3>Posso remover uma foto de capa que enviei ao catálogo?</h3>
 <p>Uma foto de capa não leva nenhum identificador nem é vinculada à sua conta, então excluir sua conta ou seus dados não a recolhe. Escreva para o contato de suporte e diga de qual quebra-cabeça se trata; removemos a foto do catálogo quando conseguirmos identificá-la. Uma foto que ninguém revisou é apagada cerca de 180 dias depois de ser enviada.</p>
 <h3>Uma tradução está errada.</h3>
@@ -69,12 +75,12 @@ layout: null
 
 <h2 id="delete-account">3. Como excluir sua conta</h2>
 <ol>
-  <li>Abra o Krono Puzzle e vá em Ajustes, Conta.</li>
-  <li>Toque em Excluir conta.</li>
+  <li>Abra o Krono Puzzle e vá em Ajustes, Conta, Perfil.</li>
+  <li>Toque em Apagar conta.</li>
   <li>Escolha se quer manter uma cópia dos seus dados neste iPhone (o padrão) ou removê-la, e confirme.</li>
 </ol>
 <p>Você sai das classificações e dos seus amigos na hora, e todos os dados nos nossos servidores são apagados em até 30 dias. Se o app não estiver mais instalado, escreva para <a class="contact" href="mailto:{{ site.support_email }}">{{ site.support_email }}</a> para pedir ajuda.</p>
-<p>Para apagar seus dados deste iPhone e da nuvem de uma vez, abra Ajustes, Seus dados, toque em Apagar todos os meus dados e escolha "Apagar tudo, inclusive na nuvem". Você entra de novo, sua conta é excluída nos nossos servidores e só então seus dados são removidos deste iPhone. Se a exclusão falhar ou você estiver sem conexão, nada é removido do iPhone. Os outros iPhones com a sessão iniciada na conta mantêm suas cópias locais até você apagá-las lá. Excluir a conta não recolhe uma foto de capa que você já enviou (veja a política de privacidade, seção 4).</p>
+<p>Um perfil simples é excluído do mesmo modo. Para apagar só uma parte dos seus dados, abra Ajustes, Seus dados, toque em Apagar todos os meus dados e escolha o que apagar; com "Apagar também da nuvem", os quebra-cabeças e montagens que você escolher são apagados também na sua conta, e a conta continua. Os outros iPhones com a sessão iniciada na conta ficam sabendo da exclusão pela sincronização. Excluir a conta não recolhe uma foto de capa que você já enviou (veja a política de privacidade, seção 4).</p>
 
 <h2 id="acknowledgements">4. Agradecimentos</h2>
 <p>O Krono Puzzle usa as fontes Archivo, distribuídas sob a SIL Open Font License, versão 1.1.</p>
